@@ -17,5 +17,6 @@ public class Main {
         System.out.println("Общая сумма покупок: " + totalSum + " руб.");
         System.out.println("Процент кэшбека: " + cashbackPercent + "%");
         System.out.println("Сумма начисленных бонусов: " + bonusAmount + " руб.");
+        System.out.println("Модуль успешно инициализирован в Git!");
     }
 }
